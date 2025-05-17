@@ -1,4 +1,5 @@
 ![theories_dag](https://github.com/user-attachments/assets/c1ada9e5-5c24-4303-802f-063bf987c0f5)
+
 Should your function only admit positive integers? Does it always return non-empty lists?
 
 Refinement types are wonderful: beyond typing, you can annotate the behaviour of your function values. It's a great ally for the correctness of a program, but there is fine print: obviously the wonder is not to do a check at runtime, but at compile time, and that may not be trivial.
